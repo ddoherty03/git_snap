@@ -28,7 +28,13 @@ attached to a branch and can be pushed.
 
 * Installation
 
-Build and install from this checkout (the renamed gem has not been published):
+Install from RubyGems:
+
+#+begin_src sh :eval no
+gem install git_snap
+#+end_src
+
+Or build and install from this checkout:
 
 #+begin_src sh :eval no
 gem build git_snap.gemspec

@@ -16,7 +16,13 @@ Pass repository root directories, not subdirectories of an existing repository. 
 
 # Installation
 
-Build and install from this checkout (the renamed gem has not been published):
+Install from RubyGems:
+
+```sh
+gem install git_snap
+```
+
+Or build and install from this checkout:
 
 ```sh
 gem build git_snap.gemspec

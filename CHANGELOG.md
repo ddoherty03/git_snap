@@ -1,5 +1,8 @@
 # [Unreleased]
 
+
+# [0.1.1] - 2026-12-16
+
 -   Reject detached HEAD before staging or committing, and honor configured upstream remotes even when their remote-tracking ref is absent.
 -   Remove unused ActiveSupport and String extensions; declare the logger dependency explicitly for Ruby versions that no longer bundle it.
 

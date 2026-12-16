@@ -9,7 +9,7 @@ Gem::Specification.new do |spec|
   spec.email = ["ded@ddoherty.net"]
 
   spec.summary = "Automatically commit changes in given directories"
-  # spec.description = "TODO: Write a longer description or delete this line."
+  spec.description = "Create timestamped Git snapshots and push them to configured remotes for scheduled backups."
   spec.homepage = "https://github.com/ddoherty03/git_snap"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6.0"
@@ -17,8 +17,8 @@ Gem::Specification.new do |spec|
   spec.metadata['allowed_push_host'] = 'https://rubygems.org'
 
   spec.metadata["homepage_uri"] = spec.homepage
-  # spec.metadata["source_code_uri"] = "TODO: Put your gem's public repo URL here."
-  # spec.metadata["changelog_uri"] = "TODO: Put your gem's CHANGELOG.md URL here."
+  spec.metadata["source_code_uri"] = spec.homepage
+  spec.metadata["changelog_uri"] = "#{spec.homepage}/blob/master/CHANGELOG.md"
 
   # Include renamed sources even before they have been staged in Git.
   spec.files = Dir.chdir(__dir__) do
