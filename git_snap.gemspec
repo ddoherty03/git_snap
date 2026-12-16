@@ -22,7 +22,7 @@ Gem::Specification.new do |spec|
 
   # Include renamed sources even before they have been staged in Git.
   spec.files = Dir.chdir(__dir__) do
-    Dir['lib/**/*.rb', 'sig/**/*.rbs', 'bin/git_snap', 'README.md', 'CHANGELOG.md', 'LICENSE.txt']
+    Dir['lib/**/*.rb', 'sig/**/*.rbs', 'bin/git_snap', 'README.{org,md}', 'CHANGELOG.{org,md}', 'LICENSE.txt']
   end
   spec.bindir = "bin"
   spec.executables = ['git_snap']
