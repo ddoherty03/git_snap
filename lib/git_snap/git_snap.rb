@@ -133,7 +133,7 @@ class GitSnap
       # Prevent overlapping scheduled runs from sharing the index.
       return false unless run_and_log?(%w[git rev-parse --git-path git-snap.lock], logger)
 
-      File.open(run_output.strip, File::RDWR | File::CREAT, 0600) do |lock|
+      File.open(run_output.strip, File::RDWR | File::CREAT, 0o600) do |lock|
         raise "Another git_snap run is active for #{dir}" unless lock.flock(File::LOCK_EX | File::LOCK_NB)
         return false unless snapshot_ready?(dir, logger)
         return false unless run_and_log?(%w[git add --all -- .], logger)

@@ -84,7 +84,7 @@ RSpec.describe GitSnap, '#run' do
     git('remote', 'add', 'origin', remote)
     hook = File.join(remote, 'hooks', 'pre-receive')
     File.write(hook, "#!/bin/sh\nexit 1\n")
-    File.chmod(0755, hook)
+    File.chmod(0o755, hook)
     write('first')
     expect { expect(snapshot).to be false }.to output(/Git command failed/).to_stderr
     File.delete(hook)
