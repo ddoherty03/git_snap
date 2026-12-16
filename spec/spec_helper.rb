@@ -3,7 +3,7 @@
 require 'pry'
 require 'debug'
 
-require "git_auto"
+require "git_snap"
 
 RSpec.configure do |config|
   # Enable flags like --only-failures and --next-failure

@@ -2,6 +2,7 @@ inherit_from:
   - ./rubocop-global.yml
 
 AllCops:
+  TargetRubyVersion: 2.6
   Exclude:
     - 'test/tmp/**/*'
     - 'vendor/bundle/**/*'

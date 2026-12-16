@@ -4,6 +4,6 @@
 
 # -*- mode: ruby -*-
 
-require 'git_auto'
+require 'git_snap'
 
-GitAuto.new(*ARGV).run
+exit(GitSnap.new(*ARGV).run ? 0 : 2)
